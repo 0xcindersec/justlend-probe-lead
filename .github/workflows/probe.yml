@@ -12,6 +12,6 @@ jobs:
       - run: |
           git config user.email lead@0xcindersec.nope
           git config user.name sw-justlenddao-lead
-          git add -A code code2
-          git commit -m "probe6: verified sources (solidity/contract/info)" || true
+          git add -A code3
+          git commit -m "probe7: live gov impl source/hash + WJST" || true
           git push || true
