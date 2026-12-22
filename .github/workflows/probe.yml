@@ -9,3 +9,9 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: python3 probe.py
+      - run: |
+          git config user.email lead@0xcindersec.nope
+          git config user.name sw-justlenddao-lead
+          git add code
+          git commit -m "probe5: tronscan contracts/code responses" || true
+          git push || true
